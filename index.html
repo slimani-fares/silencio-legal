@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Silencio — Politique de confidentialite</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #1c1917; max-width: 720px; margin: 0 auto; padding: 32px 20px; line-height: 1.55; }
+  h1 { font-size: 28px; margin-bottom: 4px; color: #10b981; }
+  h2 { font-size: 18px; margin-top: 32px; color: #1c1917; border-bottom: 1px solid #e7e5e4; padding-bottom: 6px; }
+  p, li { font-size: 15px; }
+  code { background: #f5f5f4; padding: 1px 5px; border-radius: 4px; font-size: 13px; }
+  .meta { color: #78716c; font-size: 13px; margin-bottom: 24px; }
+  .highlight { background: #ecfdf5; border-left: 3px solid #10b981; padding: 12px 14px; margin: 16px 0; border-radius: 4px; }
+</style>
+</head>
+<body>
+
+<h1>Politique de confidentialite de Silencio</h1>
+<p class="meta">Date d'entree en vigueur : 14 avril 2026 · Identifiant de l'application : <code>com.silentz.mobile</code></p>
+
+<div class="highlight">
+<strong>En bref :</strong> Silencio est un utilitaire de geo-reperage qui met votre telephone en silencieux dans les lieux que vous choisissez. Votre position en temps reel est utilisee uniquement sur votre appareil et n'est jamais envoyee a un serveur. Nous n'affichons aucune publicite, nous ne vous suivons pas et nous ne vendons pas vos donnees.
+</div>
+
+<h2>1. Qui nous sommes</h2>
+<p>Silencio (« l'application ») est publie par le developpeur de Silencio (« nous »). Pour toute question concernant cette politique ou vos donnees, contactez le developpeur via l'adresse email indiquee sur la fiche Google Play de l'application.</p>
+
+<h2>2. Informations traitees par l'application</h2>
+
+<h3>2.1 Informations utilisees uniquement sur votre appareil (jamais envoyees)</h3>
+<ul>
+  <li><strong>Votre position en temps reel.</strong> Silencio utilise les services de localisation Android pour detecter l'entree ou la sortie des zones silencieuses que vous avez definies. Cette detection se fait entierement sur votre appareil via l'API de geo-reperage d'Android. Votre position en direct n'est jamais transmise a nos serveurs, a Firebase, ni a aucun tiers.</li>
+</ul>
+
+<h3>2.2 Informations stockees dans votre compte Firebase (pour la synchronisation multi-appareils)</h3>
+<p>Si vous vous connectez avec Google, les elements suivants sont stockes sous votre propre compte dans Google Firebase :</p>
+<ul>
+  <li>Votre identifiant Firebase Authentication (un identifiant aleatoire genere par Firebase).</li>
+  <li>Votre adresse email, fournie par Google Sign-In. Elle sert uniquement a identifier votre compte ; elle n'est pas utilisee a des fins marketing et n'est pas partagee.</li>
+  <li>Les zones que vous creez : un nom de votre choix, la latitude et la longitude que vous selectionnez sur la carte, le rayon choisi, le mode sonore (silencieux ou vibreur), les preferences de notification d'entree et de sortie, et un horodatage de derniere mise a jour.</li>
+</ul>
+
+<p>Si vous ne vous connectez pas, aucune de ces informations n'est stockee en distant. L'application fonctionne entierement hors ligne, les zones etant stockees uniquement sur votre appareil.</p>
+
+<h2>3. Permissions Android et raisons</h2>
+
+<ul>
+  <li><strong>Localisation (precise et approximative, y compris en arriere-plan)</strong> — necessaire pour qu'Android puisse reveiller l'application quand vous entrez ou sortez d'une zone, meme quand l'application est fermee. Sans cette permission, la fonctionnalite principale ne fonctionne pas. Les donnees de position restent sur votre appareil.</li>
+  <li><strong>Acces aux reglages de notification (Ne pas deranger)</strong> — necessaire pour changer le mode sonore du telephone a votre place. Vous l'accordez une fois via les reglages Android.</li>
+  <li><strong>Publier des notifications</strong> — pour que l'application puisse vous informer de ses actions quand vous entrez ou sortez d'une zone. Desactivable par zone.</li>
+  <li><strong>Vibreur</strong> — une courte vibration de confirmation lors du changement de mode.</li>
+  <li><strong>Service au premier plan</strong> — requis par Android pour maintenir la fiabilite du geo-reperage en arriere-plan.</li>
+  <li><strong>Internet</strong> — utilise uniquement pour (a) Google Sign-In, (b) la synchronisation Firestore des zones que vous creez, et (c) la recherche d'adresse optionnelle lors du choix d'un lieu sur la carte (voir section 4).</li>
+</ul>
+
+<h2>4. Services tiers</h2>
+
+<h3>4.1 Google Firebase (Authentication + Cloud Firestore)</h3>
+<p>Si vous vous connectez, votre compte et vos zones sont stockes sur Google Firebase. Les donnees sont chiffrees en transit via HTTPS/TLS et stockees sous votre propre document utilisateur. Google agit comme sous-traitant, non comme destinataire a des fins publicitaires. Voir <a href="https://firebase.google.com/support/privacy">Firebase : confidentialite et securite</a>.</p>
+
+<h3>4.2 Google Sign-In</h3>
+<p>L'authentification est assuree par Google. Nous recevons uniquement un identifiant utilisateur Firebase et une adresse email ; nous ne recevons aucune autre information du compte Google.</p>
+
+<h3>4.3 OpenStreetMap Nominatim</h3>
+<p>Lorsque vous recherchez un lieu ou consultez l'adresse d'une zone existante, l'application envoie la requete ou les coordonnees de la zone au service public Nominatim a l'adresse <code>nominatim.openstreetmap.org</code> afin d'afficher une adresse lisible. Cette requete est effectuee via HTTPS et n'inclut pas votre identite. Voir la <a href="https://operations.osmfoundation.org/policies/nominatim/">politique d'utilisation de Nominatim</a>.</p>
+
+<h2>5. Ce que nous ne faisons pas</h2>
+<ul>
+  <li>Nous n'affichons aucune publicite.</li>
+  <li>Nous n'incluons aucun SDK publicitaire, d'analyse, de rapport de plantage ni de marketing.</li>
+  <li>Nous ne vous suivons pas a travers d'autres applications ou sites web.</li>
+  <li>Nous ne vendons, louons, ni partageons vos donnees personnelles avec aucun tiers.</li>
+  <li>Nous ne collectons pas vos contacts, photos, messages, calendrier, microphone, camera, donnees de sante ni historique de navigation.</li>
+</ul>
+
+<h2>6. Enfants</h2>
+<p>Silencio ne s'adresse pas aux enfants de moins de 13 ans et ne collecte pas sciemment de donnees personnelles les concernant. Si vous pensez qu'un enfant nous a transmis des donnees, contactez-nous et nous les supprimerons.</p>
+
+<h2>7. Conservation et suppression des donnees</h2>
+<p>Les zones que vous creez restent dans Firestore sous votre document utilisateur jusqu'a ce que vous les supprimiez dans l'application ou que vous en demandiez la suppression. Se deconnecter arrete la synchronisation mais ne supprime pas a lui seul votre document Firestore. Pour obtenir la suppression complete et definitive de vos donnees Firestore, contactez le developpeur via l'email indique sur la fiche Play Store en precisant l'adresse email du compte Google utilise. Le document correspondant sera supprime sous 30 jours.</p>
+
+<h2>8. Securite</h2>
+<p>Tout le trafic reseau entre l'application et Firebase ou OpenStreetMap est transmis via HTTPS/TLS. Les regles de securite Firestore restreignent chaque document utilisateur a son seul proprietaire : vous ne pouvez pas lire ou modifier les zones d'un autre utilisateur, et personne d'autre ne peut lire les votres.</p>
+
+<h2>9. Vos droits</h2>
+<p>Selon votre lieu de residence, vous pouvez avoir, en vertu du RGPD, du CCPA ou d'autres legislations locales, le droit d'acceder, rectifier, exporter ou supprimer les donnees personnelles que nous detenons vous concernant. Comme les seules donnees personnelles que nous detenons sont votre email et les zones que vous avez creees, vous pouvez exercer l'ensemble de ces droits directement dans l'application (modifier / supprimer une zone, vous deconnecter) ou en nous contactant pour une suppression complete.</p>
+
+<h2>10. Modifications de cette politique</h2>
+<p>En cas de changement significatif dans la maniere dont l'application traite vos donnees, cette page sera mise a jour et la date d'entree en vigueur ci-dessus sera modifiee. L'utilisation continue de l'application apres une telle mise a jour vaut acceptation de la politique modifiee.</p>
+
+<h2>11. Contact</h2>
+<p>Pour toute question de confidentialite ou demande de suppression, utilisez l'email de support indique sur la fiche Google Play de Silencio.</p>
+
+</body>
+</html>
